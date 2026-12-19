@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="ArthSaathi AI - AI-powered financial companion for rural India"
+    />
+
+    <title>ArthSaathi AI | Financial Companion</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- =====================================================
+         OFFLINE STATUS
+    ====================================================== -->
+
+    <div id="offlineBanner">
+      <i class="fa-solid fa-wifi"></i>
+      You are offline — Offline Mode is active
+    </div>
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <header>
+      <div class="navbar">
+        <a href="#home" class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+          </div>
+
+          Arth<span>Saathi</span>
+        </a>
+
+        <nav id="mainNav">
+          <a href="#home" class="nav-link active"> Home </a>
+
+          <a href="#features" class="nav-link"> Features </a>
+
+          <a href="#budget" class="nav-link"> Budget </a>
+
+          <a href="#schemes" class="nav-link"> Schemes </a>
+
+          <a href="#business" class="nav-link"> Business </a>
+
+          <a href="#mentors" class="nav-link"> Mentors </a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-button"
+            onclick="openVoiceAssistant()"
+            title="Voice Assistant"
+          >
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+
+          <button
+            class="icon-button menu-button"
+            onclick="toggleMenu()"
+            title="Menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <i class="fa-solid fa-sparkles"></i>
+              AI-Powered Financial Companion
+            </div>
+
+            <h1>
+              Your Money.
+              <br />
+              Your Future.
+              <br />
+              <span>Your Saathi.</span>
+            </h1>
+
+            <p>
+              ArthSaathi AI helps rural communities make smarter financial
+              decisions through simple, local-language financial guidance,
+              budgeting, government schemes and business support.
+            </p>
+
+            <div class="hero-buttons">
+              <button class="primary-btn" onclick="openBudgetPlanner()">
+                <i class="fa-solid fa-wallet"></i>
+                Plan My Budget
+              </button>
+
+              <button class="secondary-btn" onclick="openVoiceAssistant()">
+                <i class="fa-solid fa-microphone"></i>
+                Talk to Saathi
+              </button>
+            </div>
+
+            <!-- Stats -->
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-language"></i>
+                </div>
+
+                <h3>10+</h3>
+
+                <p>Local Languages</p>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-wifi"></i>
+                </div>
+
+                <h3>Offline</h3>
+
+                <p>Works Without Internet</p>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <h3>AI</h3>
+
+                <p>Scam Detection</p>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-users"></i>
+                </div>
+
+                <h3>24/7</h3>
+
+                <p>Financial Support</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             FEATURES
+        ================================================== -->
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="section-title">Everything You Need</h2>
+
+          <p class="section-subtitle">
+            Simple AI-powered tools designed for financial confidence,
+            independence and growth.
+          </p>
+
+          <div class="features-grid">
+            <!-- Scam Detector -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+
+              <h3>Scam Detector</h3>
+
+              <p>
+                Check suspicious messages, links and payment requests before
+                taking action.
+              </p>
+
+              <button class="tool-button" onclick="openScamDetector()">
+                Check Scam
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Voice AI -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-microphone"></i>
+              </div>
+
+              <h3>Voice AI Assistant</h3>
+
+              <p>
+                Ask financial questions using your voice in a simple
+                conversational way.
+              </p>
+
+              <button class="tool-button" onclick="openVoiceAssistant()">
+                Talk Now
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Translator -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-language"></i>
+              </div>
+
+              <h3>Language Translator</h3>
+
+              <p>
+                Understand financial information in regional and local
+                languages.
+              </p>
+
+              <button class="tool-button" onclick="openTranslator()">
+                Translate
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Customer Care -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+
+              <h3>Customer Care</h3>
+
+              <p>
+                Get quick guidance for common banking and financial questions.
+              </p>
+
+              <button class="tool-button" onclick="openCustomerCare()">
+                Get Help
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Government Schemes -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+
+              <h3>Government Schemes</h3>
+
+              <p>
+                Discover government schemes based on your needs and profile.
+              </p>
+
+              <button class="tool-button" onclick="openSchemeRecommender()">
+                Find Schemes
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Budget Planner -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+
+              <h3>AI Budget Planner</h3>
+
+              <p>
+                Create a simple monthly plan for income, expenses and savings.
+              </p>
+
+              <button class="tool-button" onclick="openBudgetPlanner()">
+                Create Budget
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Expense Tracker -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-receipt"></i>
+              </div>
+
+              <h3>Expense Tracker</h3>
+
+              <p>Track daily spending and understand where your money goes.</p>
+
+              <button class="tool-button" onclick="openExpenseTracker()">
+                Track Expense
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Micro Business -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-store"></i>
+              </div>
+
+              <h3>Micro Business Assistant</h3>
+
+              <p>
+                Get simple guidance for starting and managing a small business.
+              </p>
+
+              <button class="tool-button" onclick="openBusinessAssistant()">
+                Start Business
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Bachat Gat -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+
+              <h3>Bachat Gat Yojana</h3>
+
+              <p>
+                Learn about group savings, financial cooperation and community
+                opportunities.
+              </p>
+
+              <button class="tool-button" onclick="openBachatGat()">
+                Explore
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Daily Tips -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+
+              <h3>Daily Financial Tips</h3>
+
+              <p>
+                Receive simple tips to improve your everyday financial habits.
+              </p>
+
+              <button class="tool-button" onclick="showDailyTip()">
+                Today's Tip
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Mentor -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+
+              <h3>Mentor Connectivity</h3>
+
+              <p>
+                Connect with mentors and community support for financial growth.
+              </p>
+
+              <button class="tool-button" onclick="openMentors()">
+                Find Mentor
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <!-- Offline Mode -->
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-cloud-arrow-down"></i>
+              </div>
+
+              <h3>Offline Mode</h3>
+
+              <p>
+                Access essential financial tools even when internet connectivity
+                is unavailable.
+              </p>
+
+              <button class="tool-button" onclick="checkOfflineMode()">
+                Check Status
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             AI BUDGET PLANNER
+        ================================================== -->
+
+      <section id="budget" class="section">
+        <div class="container">
+          <h2 class="section-title">Smart Budget Planning</h2>
+
+          <p class="section-subtitle">
+            Make every rupee count with a simple AI-guided monthly financial
+            plan.
+          </p>
+
+          <div class="budget-section">
+            <div class="budget-card">
+              <h3>Monthly Financial Health</h3>
+
+              <p>Your savings goal progress</p>
+
+              <div class="budget-value">₹7,500</div>
+
+              <div class="progress-bar">
+                <div class="progress-fill"></div>
+              </div>
+
+              <br />
+
+              <p>
+                Suggested savings target:
+                <strong>₹10,000</strong>
+              </p>
+
+              <br />
+
+              <button class="primary-btn" onclick="openBudgetPlanner()">
+                Build My Budget
+              </button>
+            </div>
+
+            <div class="glass-card">
+              <h3>Recommended 50-30-20 Plan</h3>
+
+              <br />
+
+              <p>
+                <strong>50%</strong>
+                Needs
+              </p>
+
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 50%"></div>
+              </div>
+
+              <br />
+
+              <p>
+                <strong>30%</strong>
+                Wants & Business
+              </p>
+
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 30%"></div>
+              </div>
+
+              <br />
+
+              <p>
+                <strong>20%</strong>
+                Savings
+              </p>
+
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 20%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             GOVERNMENT SCHEMES
+        ================================================== -->
+
+      <section id="schemes" class="section">
+        <div class="container">
+          <h2 class="section-title">Government Scheme Support</h2>
+
+          <p class="section-subtitle">
+            Find relevant government financial support based on your needs.
+          </p>
+
+          <div class="scheme-grid">
+            <div class="scheme-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+
+              <h3>Agriculture Support</h3>
+
+              <p>
+                Explore financial assistance and support related to farming
+                activities.
+              </p>
+            </div>
+
+            <div class="scheme-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-person-dress"></i>
+              </div>
+
+              <h3>Women Empowerment</h3>
+
+              <p>
+                Discover opportunities supporting women's financial
+                independence.
+              </p>
+            </div>
+
+            <div class="scheme-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-shop"></i>
+              </div>
+
+              <h3>Small Business</h3>
+
+              <p>Find support relevant to micro and small business owners.</p>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 35px">
+            <button class="primary-btn" onclick="openSchemeRecommender()">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              Get Personalized Recommendations
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             MICRO BUSINESS
+        ================================================== -->
+
+      <section id="business" class="section">
+        <div class="container">
+          <h2 class="section-title">Micro Business Assistant</h2>
+
+          <p class="section-subtitle">
+            Turn your small business idea into a practical action plan.
+          </p>
+
+          <div class="business-grid">
+            <div class="business-card">
+              <h3>Build Your Business Idea</h3>
+
+              <p>
+                ArthSaathi can help you think through basic business costs,
+                pricing, savings and planning.
+              </p>
+
+              <div class="business-list">
+                <div>
+                  <i class="fa-solid fa-check"></i>
+                  Identify business idea
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-check"></i>
+                  Estimate startup costs
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-check"></i>
+                  Calculate basic pricing
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-check"></i>
+                  Plan monthly cash flow
+                </div>
+
+                <div>
+                  <i class="fa-solid fa-check"></i>
+                  Explore financial support
+                </div>
+              </div>
+
+              <br />
+
+              <button class="primary-btn" onclick="openBusinessAssistant()">
+                Start Business Planner
+              </button>
+            </div>
+
+            <div class="glass-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+
+              <h3>Business Growth</h3>
+
+              <br />
+
+              <p>
+                Track revenue, expenses and savings to understand your business
+                performance.
+              </p>
+
+              <br />
+
+              <div class="result-box success">
+                <h4>Growth Opportunity</h4>
+
+                <p>
+                  Review your expenses and identify areas where you can reduce
+                  costs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             DAILY TIP
+        ================================================== -->
+
+      <section class="section">
+        <div class="container">
+          <div class="tip-card">
+            <span class="tip-label">
+              <i class="fa-solid fa-lightbulb"></i>
+              Daily Financial Tip
+            </span>
+
+            <h3 id="dailyTip">
+              Save a small amount regularly instead of waiting to save at the
+              end of the month.
+            </h3>
+
+            <p>
+              Small and consistent savings can help create stronger financial
+              habits over time.
+            </p>
+
+            <br />
+
+            <button class="tool-button" onclick="showDailyTip()">
+              <i class="fa-solid fa-rotate"></i>
+              New Tip
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+             MENTORS
+        ================================================== -->
+
+      <section id="mentors" class="section">
+        <div class="container">
+          <h2 class="section-title">Connect With Mentors</h2>
+
+          <p class="section-subtitle">
+            Learn from people who can help you build financial confidence and
+            business skills.
+          </p>
+
+          <div class="mentor-grid">
+            <div class="mentor-card">
+              <div class="mentor-avatar">
+                <i class="fa-solid fa-user"></i>
+              </div>
+
+              <h3>Financial Mentor</h3>
+
+              <p>Budgeting & savings guidance</p>
+
+              <br />
+
+              <button
+                class="tool-button"
+                onclick="connectMentor('Financial Mentor')"
+              >
+                Connect
+              </button>
+            </div>
+
+            <div class="mentor-card">
+              <div class="mentor-avatar">
+                <i class="fa-solid fa-store"></i>
+              </div>
+
+              <h3>Business Mentor</h3>
+
+              <p>Small business guidance</p>
+
+              <br />
+
+              <button
+                class="tool-button"
+                onclick="connectMentor('Business Mentor')"
+              >
+                Connect
+              </button>
+            </div>
+
+            <div class="mentor-card">
+              <div class="mentor-avatar">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+
+              <h3>Community Mentor</h3>
+
+              <p>Bachat Gat & community support</p>
+
+              <br />
+
+              <button
+                class="tool-button"
+                onclick="connectMentor('Community Mentor')"
+              >
+                Connect
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         MODAL
+    ====================================================== -->
+
+    <div id="modalOverlay">
+      <div class="modal">
+        <button class="modal-close" onclick="closeModal()" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         TOAST
+    ====================================================== -->
+
+    <div id="toast">
+      <span id="toastMessage"> Welcome to ArthSaathi AI </span>
+    </div>
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <div class="logo">
+              <div class="logo-icon">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+              </div>
+
+              Arth<span>Saathi</span>
+            </div>
+
+            <br />
+
+            <p>
+              AI-powered financial literacy and empowerment for rural India.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Access</h3>
+
+            <a href="#home"> Home </a>
+
+            <a href="#features"> Features </a>
+
+            <a href="#budget"> Budget Planner </a>
+
+            <a href="#schemes"> Government Schemes </a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Support</h3>
+
+            <a
+              href="#"
+              onclick="
+                openCustomerCare();
+                return false;
+              "
+            >
+              Customer Care
+            </a>
+
+            <a
+              href="#"
+              onclick="
+                openVoiceAssistant();
+                return false;
+              "
+            >
+              Voice Assistant
+            </a>
+
+            <a
+              href="#"
+              onclick="
+                openMentors();
+                return false;
+              "
+            >
+              Find Mentor
+            </a>
+
+            <a
+              href="#"
+              onclick="
+                checkOfflineMode();
+                return false;
+              "
+            >
+              Offline Mode
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 ArthSaathi AI. Built for financial inclusion and empowerment.
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
